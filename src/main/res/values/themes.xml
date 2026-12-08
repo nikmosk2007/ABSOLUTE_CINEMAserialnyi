@@ -1,0 +1,6 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Zalik_projekt" parent="Theme.Material3.DayNight">
+    </style>
+
+    <style name="Theme.Zalik_projekt" parent="Base.Theme.Zalik_projekt" />
+</resources>
