@@ -12,10 +12,6 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Zalik_projekt">
         <activity
-            android:name=".AddActivity"
-            android:label="Add CINEMA"
-            android:parentActivityName=".MainActivity" />
-        <activity
             android:name=".MainActivity"
             android:exported="true"
             android:label="Cinema ta serialy"
@@ -26,10 +22,6 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity
-            android:name=".UpdateActivity"
-            android:exported="false"
-            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>
